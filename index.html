@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aim Trainer 3D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="crosshair"></div>
+
+    <div id="ui-overlay">
+        <div id="score-container" class="stat">Score: 0</div>
+        <div id="timer-container" class="stat">Time: 30</div>
+    </div>
+
+    <div id="game-over">
+        <h1>Time's Up!</h1>
+        <p id="final-score">Final Score: 0</p>
+        <button onclick="location.reload()">Play Again</button>
+    </div>
+
+    <!-- Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+    
+    <!-- Game Logic -->
+    <script src="main.js"></script>
+
+</body>
+</html>
